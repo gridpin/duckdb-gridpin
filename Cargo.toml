@@ -1,6 +1,6 @@
 [package]
 name = "gridpin_ext"
-version = "0.11.0"
+version = "0.12.0"
 edition = "2021"
 license = "Apache-2.0"
 publish = false
@@ -9,7 +9,7 @@ publish = false
 crate-type = ["staticlib"]
 
 [dependencies]
-gridpin = { git = "https://github.com/gridpin/gridpin", rev = "6bf7dd3fdc7a57e62bc961cbeeb37a782a96f854" }
+gridpin = { git = "https://github.com/gridpin/gridpin", rev = "9693359b34be30e1200307f8701ab16df7e075c3" }
 serde = "1"
 serde_json = "1"
 

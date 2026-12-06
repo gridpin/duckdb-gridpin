@@ -268,8 +268,8 @@ dependencies = [
 
 [[package]]
 name = "gridpin"
-version = "0.11.0"
-source = "git+https://github.com/gridpin/gridpin?rev=6bf7dd3fdc7a57e62bc961cbeeb37a782a96f854#6bf7dd3fdc7a57e62bc961cbeeb37a782a96f854"
+version = "0.12.0"
+source = "git+https://github.com/gridpin/gridpin?rev=9693359b34be30e1200307f8701ab16df7e075c3#9693359b34be30e1200307f8701ab16df7e075c3"
 dependencies = [
  "anyhow",
  "blake2",
@@ -288,7 +288,7 @@ dependencies = [
 
 [[package]]
 name = "gridpin_ext"
-version = "0.11.0"
+version = "0.12.0"
 dependencies = [
  "gridpin",
  "serde",
